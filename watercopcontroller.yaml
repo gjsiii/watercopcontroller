@@ -1,0 +1,54 @@
+
+# Water Cop - Control/Output
+output:
+  - platform: gpio
+    pin: 33
+    id: watercop_control_open
+  - platform: gpio
+    pin: 32
+    id: watercop_control_close
+
+button:
+  - platform: output
+    name: "Open Water Vavle"
+    output: watercop_control_open
+    duration: 2000ms
+  - platform: output
+    name: "Close Water Valve"
+    output: watercop_control_close
+    duration: 2000ms
+
+# Water Cop - Status Sensor
+binary_sensor:
+  - platform: gpio
+    name: "Water Valve Status - Open"
+    id: valve_sensor_open
+    pin:
+      number: 25
+      mode:
+        input: true
+        pulldown: true
+  - platform: gpio
+    name: "Water Valve Status - Closed"
+    id: vavlve_sensor_closed
+    pin:
+      number: 26
+      mode:
+        input: true
+        pulldown: true
+  - platform: gpio
+    name: "Water Valve Button - Open"
+    id: valve_button_open
+    pin:
+      number: 14
+      mode:
+        input: true
+        pulldown: true
+  - platform: gpio
+    name: "Water Valve Button - Close"
+    id: valve_button_close
+    pin:
+      number: 27
+      mode:
+        input: true
+        pulldown: true
