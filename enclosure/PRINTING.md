@@ -12,7 +12,9 @@ There are two housings. They hold the same board and go together the same way; c
 
 | File | What it is |
 |---|---|
-| `enclosure-small.3mf`, `enclosure-large.3mf` | Ready to open in a slicer |
+| `enclosure-small.3mf` | Small housing, with the device name and button labels on the lid |
+| `enclosure-large.3mf` | Large housing, button labels only |
+| `enclosure-large-with-name.3mf` | Large housing, with the device name and button labels |
 | `enclosure-small.f3d`, `enclosure-large.f3d` | Fusion 360 designs, if you want to change something |
 
 The Fusion files also contain simple block models of the board and its tall parts, which help when checking a change for fit. They are not meant to be printed.
@@ -27,7 +29,7 @@ Each housing is four printed parts:
 
 ## Printing
 
-<!-- TODO: filament and slicer settings actually used for the first prints. -->
+The `.3mf` files are Bambu Studio projects set up for a Bambu Lab H2C with a 0.4 mm nozzle and PLA. They already contain the print settings, the colour assigned to each part and the plate layout, so in Bambu Studio you can open one and print. With another printer or slicer, use the notes below.
 
 - **Orientation.** Print the base with its back on the bed. Print the lid face-down, so the lettering comes out flat and crisp against the bed. Print the caps with the round top on the bed.
 - **Supports.** None are needed. The top of the cable opening and the small pockets behind the wall-mount slots are short bridges.
