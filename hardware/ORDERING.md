@@ -12,7 +12,7 @@ Other manufacturers will work too. The Gerber files are standard; the BOM and pi
 | `fabrication/bom.xlsx` | Parts list for assembly |
 | `fabrication/pick-and-place.xlsx` | Where each part goes |
 | `schematic.pdf` | The circuit, for reference |
-| `easyeda/` | Editable EasyEDA Pro project |
+| `easyeda/` | Editable EasyEDA Pro schematic and board files |
 
 ## Steps at JLCPCB
 
