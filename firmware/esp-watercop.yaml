@@ -43,6 +43,11 @@ wifi:
     ssid: "WaterCop Fallback Hotspot"
     password: !secret esp_watercop_ap_password
 
+# If the device cannot join Wi-Fi it starts the fallback hotspot above. The
+# captive portal gives that hotspot a page for entering new Wi-Fi details.
+# It offers no control of the valve.
+captive_portal:
+
 # No web server on purpose: the device is controlled only by its own buttons
 # and by Home Assistant over the encrypted API. ESPHome's built-in web page
 # would let anyone on the network open or close the valve.
