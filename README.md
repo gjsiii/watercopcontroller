@@ -84,7 +84,7 @@ The WaterCop's accessory jack carries two things: a pair of contacts that tell y
 | D9 | 20 | CLOSE button |
 | D5, D6, D7, D10 | 23, 16, 17, 18 | Spare, brought out to pads J4 with 3.3 V and ground |
 
-The full schematic is in [`hardware/schematic.pdf`](hardware/schematic.pdf).
+The full schematic is in [`hardware/schematic.pdf`](hardware/schematic.pdf) (also as an [image](hardware/schematic.png)).
 
 ## Firmware
 
